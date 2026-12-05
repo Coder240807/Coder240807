@@ -1,24 +1,51 @@
-# 💫 About Me:
-I’m a B.Tech Information Technology student with a strong interest in Frontend Development and Artificial Intelligence. I enjoy building responsive web applications, integrating real-world APIs, and exploring AI/ML and NLP through practical projects. I focus on writing clean, maintainable code and continuously improving my technical skills through hands-on learning, internships, and certifications.
+# Vigya Verma
 
+**Flutter Application Developer** | B.Tech Information Technology (CGPA 8.7), Ajay Kumar Garg Engineering College, expected 2029
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vigya2408) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Vigya Verma) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:VERMA.VIGYA2007@GMAIL.COM) 
+I build cross-platform mobile apps with Flutter and Dart, with hands-on work in REST API integration, OAuth 2.0 (PKCE) authentication, payments, push notifications and real-time WebSocket features. I work from Figma designs alongside UI/UX designers and ship with GitHub Actions CI/CD. **Open to Flutter / mobile app development internships.**
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Coder240807&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Coder240807&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Coder240807&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Coder240807&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+### [Kisekae](https://github.com/Coder240807/kisekae): Fashion-shopping app with virtual try-on
+`Flutter` `Django` `Firebase` `Unity` `MakeHuman` `Google ML Kit` `Razorpay`
+- Built in a four-person team with separate buyer and seller experiences and synchronized workflows.
+- Two try-on approaches: a 3D avatar pipeline (Unity, MakeHuman) embedded via `flutter_unity_widget`, and an AI pipeline that changes clothing on the user.
+- Camera body tracking with Google ML Kit pose detection.
+- Google OAuth 2.0 sign-in (PKCE), Razorpay payments, and FCM push notifications.
+- Figma designs implemented in Flutter with loading, empty and error states handled; deployed with GitHub Actions CI/CD.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### [MOSAIC](https://github.com/Coder240807/mosaic): Real-time chess app
+`Flutter` `Dart` `Dio` `WebSockets` `SharedPreferences` `Firebase`
+- Rated online play, daily games, rated bots and pass-and-play.
+- Real-time matchmaking over WebSockets in four formats (Bullet, Blitz, Rapid, Classical) with clocks, draw offers, rematches and in-game chat.
+- Post-game analysis (evaluation graph with `fl_chart`), daily puzzles, Puzzle Rush, tournaments (Swiss, Round Robin, Knockout), and clubs with chat and leaderboards.
+- Repository-based structure over REST (Dio) and WebSockets, with offline caching and FCM push notifications.
+- Figma designs implemented in Flutter; deployed with GitHub Actions CI/CD.
 
----
-[![](https://visitcount.itsvg.in/api?id=Coder240807&icon=0&color=0)](https://visitcount.itsvg.in)
+## Experience
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Application Developer**, Software Incubator - Software Development Center (SDC-SI), Ghaziabad
+- Structure Flutter apps with MVVM, separating UI, business logic and data layers.
+- Integrate REST APIs from a Django backend using Dio, with cookie-based sessions and Flutter Secure Storage.
+- Build browser-based games and animations in HTML, CSS and vanilla JavaScript.
+
+## Technical Skills
+
+| Area | Skills |
+|---|---|
+| Languages | Dart, Kotlin, Java, Python, JavaScript, HTML/CSS |
+| Mobile | Flutter, MVVM, flutter_unity_widget, flutter_local_notifications |
+| Networking and Backend | Dio, REST APIs, WebSockets, Django (API integration), Firebase (Cloud Messaging) |
+| Auth and Storage | Google OAuth 2.0 (PKCE), Flutter Secure Storage, SharedPreferences |
+| Integrations | Razorpay, Google ML Kit, Unity |
+| Tools | Git, GitHub, GitHub Actions (CI/CD), VS Code, Flutter SDK, Figma |
+
+Currently learning: Flutter state management and automated testing.
+
+## Achievements
+
+Cleared the college-level round of Smart India Hackathon (SIH) 2025.
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/vigya-verma-60b6a9274) | [Email](mailto:verma.vigya2007@gmail.com)
